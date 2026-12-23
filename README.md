@@ -2,11 +2,11 @@
 
 **SUPER+I**: a GTK4 settings app for a Hyprland desktop, plus the **theme engine** that keeps every tool's colours in step. The native config files stay the source of truth: Settings reads them, edits only the line it means to, and backs up the file first.
 
-![Settings home](docs/screenshots/home.png)
+![Settings home](docs/screenshots/home.jpg)
 
 <p align="center">
-  <img src="docs/screenshots/home-cyberpunk.png" width="49%" alt="Settings in the Cyberpunk look">
-  <img src="docs/screenshots/looks-daylight.png" width="49%" alt="Looks window in Daylight">
+  <img src="docs/screenshots/home-cyberpunk.jpg" width="49%" alt="Settings in the Cyberpunk look">
+  <img src="docs/screenshots/looks-daylight.jpg" width="49%" alt="Looks window in Daylight">
 </p>
 
 *Part of [uyanArch](https://github.com/hanzoolo/uyanArch), a hand-built Arch Linux + Hyprland desktop. Every screenshot uses demo data.*
@@ -29,12 +29,12 @@ I kept wanting to change the same things, such as lock timers, sizes and toggles
 A search box in the header bar searches every setting and lands on its row.
 
 <p align="center">
-  <img src="docs/screenshots/waybar.png" width="49%" alt="Waybar page">
-  <img src="docs/screenshots/night-light.png" width="49%" alt="Night light page">
+  <img src="docs/screenshots/waybar.jpg" width="49%" alt="Waybar page">
+  <img src="docs/screenshots/night-light.jpg" width="49%" alt="Night light page">
 </p>
 <p align="center">
-  <img src="docs/screenshots/display.png" width="49%" alt="Screens page">
-  <img src="docs/screenshots/terminal.png" width="49%" alt="Terminal designer">
+  <img src="docs/screenshots/display.jpg" width="49%" alt="Screens page">
+  <img src="docs/screenshots/terminal.jpg" width="49%" alt="Terminal designer">
 </p>
 
 ## The theme engine
