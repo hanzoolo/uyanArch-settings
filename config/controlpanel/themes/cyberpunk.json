@@ -1,0 +1,60 @@
+{
+ "name": "Cyberpunk",
+ "dark": true,
+ "description": "Neon yellow, cyan and magenta on deep violet-black — glow borders, a spinning gradient edge, CRT scanlines and a periodic Waybar/lock-screen glitch.",
+ "bg": "#0a0612",
+ "fg": "#f2f0ff",
+ "red": "#ff2a6d",
+ "amber": "#fcee0a",
+ "green": "#00ff9f",
+ "cyan": "#05d9e8",
+ "blue": "#00b3ff",
+ "purple": "#d600ff",
+ "border_active": "#fcee0a",
+ "border_active2": "#d600ff",
+ "edge_tint": 0.75,
+ "style": {
+  "rounding": 0,
+  "gaps_in": 3,
+  "gaps_out": 6,
+  "border": 2,
+  "blur": true,
+  "blur_size": 6,
+  "blur_passes": 2,
+  "opacity": 0.92
+ },
+ "icons": "Papirus-Dark",
+ "scheme": "dark",
+ "animations": "snappy",
+ "fx": {
+  "glow": {
+   "enabled": true,
+   "color": "amber",
+   "range": 24,
+   "power": 3
+  },
+  "gradient_border": {
+   "spin": true,
+   "spin_seconds": 14
+  },
+  "screen_shader": {
+   "enabled": true,
+   "shader": "crt-scanline.frag",
+   "intensity": 1
+  },
+  "distortion": {
+   "enabled": true,
+   "interval_seconds": 15,
+   "duration_ms": 220,
+   "strength": 2,
+   "screen_desktop": false,
+   "screen_lock": false,
+   "waybar": true,
+   "lockscreen": true
+  },
+  "lock_shader": {
+   "enabled": true,
+   "intensity": 1
+  }
+ }
+}

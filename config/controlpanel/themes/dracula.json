@@ -1,0 +1,28 @@
+{
+ "name": "Dracula",
+ "dark": true,
+ "description": "The classic purple-and-pink dark theme.",
+ "bg": "#282a36",
+ "fg": "#f8f8f2",
+ "red": "#ff5555",
+ "amber": "#ffb86c",
+ "green": "#50fa7b",
+ "cyan": "#8be9fd",
+ "blue": "#8be9fd",
+ "purple": "#bd93f9",
+ "border_active": "#bd93f9",
+ "edge_tint": 0.3,
+ "style": {
+  "rounding": 10,
+  "gaps_in": 4,
+  "gaps_out": 8,
+  "border": 2,
+  "blur": true,
+  "blur_size": 8,
+  "blur_passes": 2,
+  "opacity": 0.94
+ },
+ "icons": "Papirus-Dark",
+ "scheme": "dark",
+ "animations": "smooth"
+}

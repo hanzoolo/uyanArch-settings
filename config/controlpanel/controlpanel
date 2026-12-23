@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+# Open the Settings window. Single-instance (GtkApplication): a second call
+# re-activates the running window.
+#   --toggle   close it instead when it is the focused window (SUPER+I)
+#   --page P   open on page P, e.g. --page "Display" ("Storage"/"Applications" → "Apps & Storage")
+#   --view V   with --page "Apps & Storage": overview|installed|running|storage
+#   --find ID  open on the page holding setting ID and scroll to its row (Quick Settings search)
+# setsid: detached from the caller, so restarting Waybar never takes it down.
+exec setsid -f python3 "$(dirname "$(readlink -f "$0")")/app.py" "$@" >/dev/null 2>&1

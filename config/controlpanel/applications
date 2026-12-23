@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Applications now lives inside Settings: Settings > Apps & Storage (since 2026-11-18).
+# This wrapper keeps the old entry point (and muscle memory) working.
+#   --view overview|installed|running|storage   open on that tab
+#   --toggle                                    close Settings instead when it is focused
+exec "$(dirname "$(readlink -f "$0")")/controlpanel" --page "Apps & Storage" "$@"

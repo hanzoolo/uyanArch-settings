@@ -1,0 +1,28 @@
+{
+ "name": "Nord",
+ "dark": true,
+ "description": "Cool arctic blues and muted frost.",
+ "bg": "#2e3440",
+ "fg": "#eceff4",
+ "red": "#bf616a",
+ "amber": "#ebcb8b",
+ "green": "#a3be8c",
+ "cyan": "#88c0d0",
+ "blue": "#81a1c1",
+ "purple": "#b48ead",
+ "border_active": "#88c0d0",
+ "edge_tint": 0.3,
+ "style": {
+  "rounding": 8,
+  "gaps_in": 4,
+  "gaps_out": 8,
+  "border": 1,
+  "blur": true,
+  "blur_size": 6,
+  "blur_passes": 2,
+  "opacity": 0.95
+ },
+ "icons": "Papirus-Dark",
+ "scheme": "dark",
+ "animations": "smooth"
+}

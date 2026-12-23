@@ -1,0 +1,114 @@
+/* Control panel — same dark palette as the Waybar capsules and hypr/panels. */
+window.cp { background: #0f0f0f; color: #ffffff;
+  font-family: "JetBrainsMono Nerd Font", monospace; font-size: 13px; }
+.cp stacksidebar { background: #141414; border-right: 1px solid rgba(255,255,255,0.10); color: inherit; }
+.cp stacksidebar row { padding: 10px 14px; border-radius: 9px; margin: 3px 6px; color: inherit; }
+/* color: inherit (here and on the list) -- the window's fg; GTK's light variant colours the
+   list and its rows black, which put black page names on this dark sidebar (Xvfb, or any start
+   without the dark preference) */
+.cp stacksidebar row:selected { background: rgba(255,255,255,0.10); }
+.cp .page-title { font-size: 20px; font-weight: bold; }
+.cp .section-title { color: #9ca3af; font-size: 11px; font-weight: bold; margin-top: 12px; }
+.cp .setting { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 12px; padding: 10px 14px; }
+.cp .setting-label { font-weight: bold; }
+.cp .hint { color: #9ca3af; font-size: 11px; }
+.cp .status { font-size: 11px; color: #9ca3af; }
+.cp .status.ok { color: #22c55e; }
+.cp .status.err { color: #ef4444; }
+.cp button { background: rgba(255,255,255,0.08); color: #ffffff; border-radius: 9px;
+  border: 1px solid rgba(255,255,255,0.18); padding: 4px 12px; box-shadow: none; }
+.cp button:hover { background: rgba(255,255,255,0.14); }
+.cp entry, .cp spinbutton { background: rgba(255,255,255,0.06); color: #ffffff;
+  border: 1px solid rgba(255,255,255,0.18); border-radius: 9px; box-shadow: none; }
+.cp .footer { border-top: 1px solid rgba(255,255,255,0.10); padding-top: 10px; }
+
+/* switches: styled here so they follow the theme (stock GTK blue would not) */
+.cp switch { background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.18); box-shadow: none; }
+.cp switch:checked { background: #7db0ff; }
+.cp switch slider { background: #ffffff; box-shadow: none; }
+
+/* theme cards */
+.cp button.theme-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 12px; padding: 10px 12px; }
+.cp button.theme-card:hover { background: rgba(255,255,255,0.09); }
+.cp button.theme-card.current { border: 1px solid #7db0ff; background: rgba(125,176,255,0.10); }
+.cp .theme-name { font-weight: bold; }
+
+/* live meters */
+.cp progressbar trough { background: rgba(255,255,255,0.10); min-height: 8px; border-radius: 4px; border: none; }
+.cp progressbar progress { background: #7db0ff; min-height: 8px; border-radius: 4px; border: none; }
+.cp progressbar.warn progress { background: #f5a623; }
+.cp progressbar.hot progress { background: #ef4444; }
+.cp .metric-name { color: #9ca3af; }
+.cp .metric-value { font-weight: bold; }
+.cp .banner { background: rgba(245,166,35,0.10); border: 1px solid rgba(245,166,35,0.45);
+  border-radius: 12px; padding: 10px 14px; }
+.cp button.mode-on { border: 1px solid #7db0ff; background: rgba(125,176,255,0.14); }
+
+/* Looks window */
+.cp .looklist { background: #141414; border-right: 1px solid rgba(255,255,255,0.10); color: inherit; }
+.cp .looklist row { padding: 8px 12px; border-radius: 9px; margin: 3px 6px; color: inherit; }
+.cp .looklist row:selected { background: rgba(255,255,255,0.10); }
+.cp .look-name { font-weight: bold; }
+.cp .tag { color: #7db0ff; font-size: 11px; font-weight: bold; }
+.cp .tile { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.10);
+  border-radius: 12px; padding: 6px; }
+.cp .tile.member { border: 1px solid #7db0ff; background: rgba(125,176,255,0.08); }
+.cp button.primary { background: #7db0ff; color: #000000; border: none; font-weight: bold; }
+.cp button.primary:hover { background: #a3c4ff; }
+
+/* sliders (Audio) */
+.cp scale trough { background: rgba(255,255,255,0.10); min-height: 8px; border-radius: 4px; border: none; }
+.cp scale highlight { background: #7db0ff; min-height: 8px; border-radius: 4px; border: none; }
+.cp scale slider { background: #ffffff; min-width: 16px; min-height: 16px; border-radius: 8px;
+  border: none; box-shadow: none; }
+
+/* Home, header bar, tabs, "More options" (2026-12-13). No colour literals on purpose: colours come
+   from currentColor and the themed .setting / .tag / .hint / button.mode-on rules above, so every
+   look recolours them without a themes.py rebase. */
+.cp .cp-header { border-bottom: 1px solid alpha(currentColor, 0.10); padding-bottom: 6px; }
+.cp button.cp-back { min-width: 34px; padding: 4px 10px; font-size: 15px; }
+.cp button.crumb { background: none; border: none; box-shadow: none; padding: 2px 6px; font-weight: bold; color: alpha(currentColor, 0.65); }
+.cp button.crumb:hover { background: alpha(currentColor, 0.08); }
+.cp .crumb-here { font-weight: bold; padding: 2px 6px; }
+.cp .crumb-sep { color: alpha(currentColor, 0.40); }
+.cp .home-card { padding: 16px 24px; }
+.cp button.home-id { background: none; border: none; box-shadow: none; padding: 4px; border-radius: 12px; }
+.cp button.home-id:hover { background: alpha(currentColor, 0.06); }
+.cp .home-avatar { border-radius: 999px; background: alpha(currentColor, 0.10);
+  border: 2px solid alpha(currentColor, 0.18); }
+.cp .home-initials { font-size: 34px; font-weight: bold; }
+.cp .home-name { font-size: 24px; font-weight: bold; }
+.cp .home-who { font-size: 12px; }
+.cp button.home-action { padding: 6px 14px; }
+.cp .home-action-glyph { font-size: 14px; }
+.cp .home-group { margin-top: 22px; }
+.cp .home-tile { background: alpha(currentColor, 0.04); border: 1px solid alpha(currentColor, 0.10);
+  border-radius: 14px; padding: 6px 8px 8px; }
+.cp button.home-tile-head { background: none; border: none; box-shadow: none; padding: 5px 10px; border-radius: 10px; }
+.cp button.home-tile-head:hover { background: alpha(currentColor, 0.08); }
+.cp .home-tile-sep { margin: 2px 10px 3px; background: alpha(currentColor, 0.10); min-height: 1px; }
+.cp button.home-sub { background: none; border: none; box-shadow: none; padding: 3px 12px; min-height: 22px; border-radius: 8px; font-weight: normal; }
+.cp button.home-sub:hover { background: alpha(currentColor, 0.08); }
+.cp .home-sub-glyph { font-size: 14px; min-width: 22px; font-weight: normal; }
+.cp .home-sub-chevron { font-size: 10px; color: alpha(currentColor, 0.35); }
+.cp button.home-sub:hover .home-sub-chevron { color: alpha(currentColor, 0.70); }
+.cp .home-glyph { font-size: 22px; min-width: 34px; }
+.cp .home-tile-title { font-size: 15px; }
+.cp .home-info { border: 1px solid alpha(currentColor, 0.22); border-radius: 12px; padding: 10px 20px;
+  background: alpha(currentColor, 0.03); }
+.cp .home-info-icon { font-size: 15px; min-width: 20px; }
+.cp .home-info-label { font-weight: bold; }
+.cp stackswitcher.page-tabs { margin-top: 4px; margin-bottom: 6px; }
+.cp stackswitcher.page-tabs button { padding: 5px 14px; }
+.cp stackswitcher.page-tabs button:checked { background: alpha(currentColor, 0.16); font-weight: bold; }
+.cp button.more-options { background: none; border: none; box-shadow: none; padding: 2px 8px; font-size: 11px; font-weight: bold;
+  color: alpha(currentColor, 0.70); }
+.cp button.more-options:hover { background: alpha(currentColor, 0.08); }
+/* Sections (2026-12-13, round 3): the side panel of a section's pages. No colour literals. */
+.cp .cp-side { padding-bottom: 12px; }
+.cp .cp-side row { padding: 9px 14px; }
+.cp .side-glyph { font-size: 15px; font-weight: normal; }
+.cp .home-glyph-small { font-size: 18px; min-width: 26px; font-weight: normal; }
+.cp .autostart-row { padding: 6px 0; border-bottom: 1px solid alpha(currentColor, 0.06); }

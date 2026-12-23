@@ -1,0 +1,28 @@
+{
+ "name": "Tokyo Night",
+ "dark": true,
+ "description": "Calm indigo with soft pastel accents.",
+ "bg": "#1a1b26",
+ "fg": "#c0caf5",
+ "red": "#f7768e",
+ "amber": "#e0af68",
+ "green": "#9ece6a",
+ "cyan": "#7dcfff",
+ "blue": "#7aa2f7",
+ "purple": "#bb9af7",
+ "border_active": "#7aa2f7",
+ "edge_tint": 0.3,
+ "style": {
+  "rounding": 12,
+  "gaps_in": 4,
+  "gaps_out": 10,
+  "border": 1,
+  "blur": true,
+  "blur_size": 8,
+  "blur_passes": 2,
+  "opacity": 0.94
+ },
+ "icons": "Papirus-Dark",
+ "scheme": "dark",
+ "animations": "smooth"
+}

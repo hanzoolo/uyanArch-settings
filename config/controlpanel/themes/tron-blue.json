@@ -1,0 +1,28 @@
+{
+ "name": "Tron Blue",
+ "dark": true,
+ "description": "Electric cyan grid lines on black \u2014 the Grid.",
+ "bg": "#03060c",
+ "fg": "#d8f6ff",
+ "red": "#ff4d5e",
+ "amber": "#ffb347",
+ "green": "#3dffd0",
+ "cyan": "#6ee7ff",
+ "blue": "#00c8ff",
+ "purple": "#7a8cff",
+ "border_active": "#00d4ff",
+ "edge_tint": 0.8,
+ "style": {
+  "rounding": 2,
+  "gaps_in": 4,
+  "gaps_out": 8,
+  "border": 2,
+  "blur": true,
+  "blur_size": 4,
+  "blur_passes": 2,
+  "opacity": 0.9
+ },
+ "icons": "Papirus-Dark",
+ "scheme": "dark",
+ "animations": "snappy"
+}

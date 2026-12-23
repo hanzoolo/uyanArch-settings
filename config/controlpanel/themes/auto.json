@@ -1,0 +1,17 @@
+{
+ "name": "From wallpaper",
+ "dark": true,
+ "description": "Colours pulled from mount-everest-3840x2160-11019.jpg.",
+ "bg": "#0a0f15",
+ "fg": "#e6eaf0",
+ "border_active": "#719fd6",
+ "edge_tint": 0.6,
+ "scheme": "dark",
+ "source": "~/Pictures/Wallpapers/mount-everest-3840x2160-11019.jpg",
+ "red": "#d67179",
+ "amber": "#d6b171",
+ "green": "#71d692",
+ "cyan": "#71c5d6",
+ "blue": "#719fd6",
+ "purple": "#ac71d6"
+}

@@ -1,0 +1,28 @@
+{
+ "name": "Catppuccin Mocha",
+ "dark": true,
+ "description": "Warm, low-contrast pastels on mocha.",
+ "bg": "#1e1e2e",
+ "fg": "#cdd6f4",
+ "red": "#f38ba8",
+ "amber": "#f9e2af",
+ "green": "#a6e3a1",
+ "cyan": "#94e2d5",
+ "blue": "#89b4fa",
+ "purple": "#cba6f7",
+ "border_active": "#cba6f7",
+ "edge_tint": 0.3,
+ "style": {
+  "rounding": 16,
+  "gaps_in": 5,
+  "gaps_out": 12,
+  "border": 2,
+  "blur": true,
+  "blur_size": 10,
+  "blur_passes": 3,
+  "opacity": 0.92
+ },
+ "icons": "Papirus-Dark",
+ "scheme": "dark",
+ "animations": "smooth"
+}

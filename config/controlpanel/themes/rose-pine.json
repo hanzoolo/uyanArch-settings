@@ -1,0 +1,28 @@
+{
+ "name": "Ros\u00e9 Pine",
+ "dark": true,
+ "description": "Soft dusk: rose, gold and foam.",
+ "bg": "#191724",
+ "fg": "#e0def4",
+ "red": "#eb6f92",
+ "amber": "#f6c177",
+ "green": "#9ccfd8",
+ "cyan": "#9ccfd8",
+ "blue": "#7aa7c7",
+ "purple": "#c4a7e7",
+ "border_active": "#ebbcba",
+ "edge_tint": 0.3,
+ "style": {
+  "rounding": 14,
+  "gaps_in": 5,
+  "gaps_out": 12,
+  "border": 1,
+  "blur": true,
+  "blur_size": 10,
+  "blur_passes": 3,
+  "opacity": 0.93
+ },
+ "icons": "Papirus-Dark",
+ "scheme": "dark",
+ "animations": "smooth"
+}

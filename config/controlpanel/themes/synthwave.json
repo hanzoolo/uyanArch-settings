@@ -1,0 +1,28 @@
+{
+ "name": "Synthwave",
+ "dark": true,
+ "description": "80s sunset: hot pink, cyan and purple night.",
+ "bg": "#1a1027",
+ "fg": "#f4eeff",
+ "red": "#fe4450",
+ "amber": "#fede5d",
+ "green": "#72f1b8",
+ "cyan": "#36f9f6",
+ "blue": "#7f8cff",
+ "purple": "#ff7edb",
+ "border_active": "#ff7edb",
+ "edge_tint": 0.7,
+ "style": {
+  "rounding": 10,
+  "gaps_in": 5,
+  "gaps_out": 10,
+  "border": 2,
+  "blur": true,
+  "blur_size": 10,
+  "blur_passes": 3,
+  "opacity": 0.9
+ },
+ "icons": "Papirus-Dark",
+ "scheme": "dark",
+ "animations": "smooth"
+}

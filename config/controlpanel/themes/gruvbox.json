@@ -1,0 +1,28 @@
+{
+ "name": "Gruvbox",
+ "dark": true,
+ "description": "Retro warm earth tones.",
+ "bg": "#282828",
+ "fg": "#ebdbb2",
+ "red": "#fb4934",
+ "amber": "#fabd2f",
+ "green": "#b8bb26",
+ "cyan": "#8ec07c",
+ "blue": "#83a598",
+ "purple": "#d3869b",
+ "border_active": "#fabd2f",
+ "edge_tint": 0.3,
+ "style": {
+  "rounding": 4,
+  "gaps_in": 3,
+  "gaps_out": 6,
+  "border": 2,
+  "blur": false,
+  "blur_size": 8,
+  "blur_passes": 1,
+  "opacity": 1.0
+ },
+ "icons": "Papirus-Dark",
+ "scheme": "dark",
+ "animations": "snappy"
+}

@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Open the Looks window (themes + wallpaper sets). Single-instance; SUPER+SHIFT+W.
+#   --toggle   close it instead when it is the focused window
+# setsid: detached from the caller, so restarting Waybar never takes it down.
+exec setsid -f python3 "$(dirname "$(readlink -f "$0")")/looks.py" "$@" >/dev/null 2>&1
